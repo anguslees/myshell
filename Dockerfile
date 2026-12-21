@@ -1,4 +1,4 @@
-FROM debian:testing@sha256:c240b815979ec685c62bcab142767b8b4fef7599f333e648b5373aebff20e781
+FROM debian:testing@sha256:c1ebfea5b7ecaedc38644a60fbd64dea967dd829933a869ca200d1368c81fa74
 MAINTAINER Angus Lees <gus@inodes.org>
 
 RUN \
